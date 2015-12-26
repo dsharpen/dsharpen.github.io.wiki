@@ -44,24 +44,24 @@ DOS	不言自明：拒絕服務的模塊。
 Metasploit：http://metasploit.com/download＃電流源：https://github.com/rapid7/metasploit-framework 
 ##
 
-require 'msf/core'
+`require 'msf/core'`
 
-class Metasploit3 < Msf::Auxiliary
+`class Metasploit3 < Msf::Auxiliary`
 
-  def initialize(info = {})
-    super(update_info(info,
-      'Name'           => 'Module name',
-      'Description'    => %q{
-        Say something that the user might want to know.
-      },
-      'Author'         => [ 'Name' ],
-      'License'        => MSF_LICENSE
-    ))
-  end
+  `def initialize(info = {})`
+    `super(update_info(info,`
+      `'Name'           => 'Module name',`
+      `'Description'    => %q{`
+        `Say something that the user might want to know.`
+      `},`
+      `'Author'         => [ 'Name' ],`
+      `'License'        => MSF_LICENSE`
+    `))`
+  `end`
 
-  def run
-    # Main function
-  end
+  `def run`
+    `# Main function`
+  `end`
 
 end
 
